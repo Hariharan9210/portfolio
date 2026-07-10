@@ -62,7 +62,7 @@ export default function Resume() {
               ))}
             </div>
           </div>
-
+          {/* adding resume */}
           <motion.a
             href="./public/Resume.pdf"
             download
