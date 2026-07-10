@@ -9,24 +9,24 @@ const projects = [
     description:
       "A full-stack Hospital Management System built using the MERN stack with JWT authentication, role-based access control, patient, doctor, and appointment management.",
     tags: ["React.js", "Node.js", "Express.js", "MongoDB"],
-    demo: "https://your-live-demo.vercel.app",
-    code: "https://github.com/yourusername/hospital-management",
+    demo: "https://hospital-management-system-5.vercel.app/",
+    code: "https://github.com/Hariharan9210/hospital-management-system.git",
   },
   {
     title: "Google Extension Manager",
     description:
       "A React-based application for managing browser extensions with search, filtering, and CRUD functionality through a responsive interface.",
     tags: ["React.js", "JavaScript", "CSS", "HTML"],
-    demo: "https://your-live-demo.vercel.app",
-    code: "https://github.com/yourusername/google-extension-manager",
+    demo: "https://hariharan9210.github.io/Extensions-Manager/",
+    code: "https://github.com/Hariharan9210/Extensions-Manager.git",
   },
   {
     title: "Portfolio Website",
     description:
       "A responsive personal portfolio showcasing projects, technical skills, certifications, and contact information with modern UI and animations.",
     tags: ["React.js", "Tailwind CSS", "Framer Motion", "Vite"],
-    demo: "https://yourportfolio.vercel.app",
-    code: "https://github.com/yourusername/portfolio",
+    demo: "portfolio-sparts1.vercel.app",
+    code: "https://github.com/Hariharan9210/portfolio.git",
   },
   {
     title: "Virtual Mouse Using OpenCV",
@@ -34,15 +34,15 @@ const projects = [
       "A computer vision application using Python, OpenCV, and MediaPipe to control mouse movement and clicks with hand gestures.",
     tags: ["Python", "OpenCV", "MediaPipe", "Computer Vision"],
     demo: "",
-    code: "https://github.com/yourusername/virtual-mouse",
+    code: "https://github.com/Hariharan9210/virtualmouse.git",
   },
   {
     title: "Library Management System",
     description:
       "A full-stack Library Management System developed using the MERN stack for managing books, users, borrowing, returns, and inventory with authentication.",
     tags: ["React.js", "Node.js", "Express.js", "MongoDB"],
-    demo: "https://your-demo.vercel.app",
-    code: "https://github.com/yourusername/library-management-system",
+    demo: "",
+    code: "https://github.com/Hariharan9210/librarymanagement.git",
   },
     {
     title: "Skin Cancer Detection System",
