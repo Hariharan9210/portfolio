@@ -62,10 +62,10 @@ export default function Resume() {
               ))}
             </div>
           </div>
-          {/* adding resume */}
+
           <motion.a
-            href="./public/Resume.pdf"
-            download
+            href="/Resume.pdf"
+            download="Resume.pdf"
             whileHover={{ scale: 1.04 }}
             whileTap={{ scale: 0.97 }}
             style={{
